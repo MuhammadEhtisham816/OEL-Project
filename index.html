@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ehtisham Sheikh | Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="#home" class="logo">Ehtisham</a>
+
+        <!-- Hidden checkboxes store on/off state without JavaScript -->
+        <input
+          type="checkbox"
+          id="theme-toggle"
+          class="toggle-input"
+          aria-label="Dark theme"
+        />
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="toggle-input"
+          aria-label="Open menu"
+        />
+
+        <ul class="nav-links">
+          <li>
+            <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+          </li>
+          <li>
+            <a href="#about"><i class="fa-solid fa-user"></i> About</a>
+          </li>
+          <li>
+            <a href="#skills"><i class="fa-solid fa-code"></i> Skills</a>
+          </li>
+          <li>
+            <a href="#projects"
+              ><i class="fa-solid fa-folder-open"></i> Projects</a
+            >
+          </li>
+          <li>
+            <a href="#education"
+              ><i class="fa-solid fa-graduation-cap"></i> Education</a
+            >
+          </li>
+          <li>
+            <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <label for="theme-toggle" class="icon-btn" title="Change theme">
+            <i class="fa-solid fa-moon"></i>
+            <i class="fa-solid fa-sun"></i>
+          </label>
+          <label for="menu-toggle" class="icon-btn menu-btn" title="Menu">
+            <i class="fa-solid fa-bars"></i>
+          </label>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home">
+        <div class="home-text">
+          <p class="hello">Hello, I'm</p>
+          <h1>Ehtisham</h1>
+          <h2 class="typing">Cyber Security Enthusiast</h2>
+          <p class="intro">
+            I build exceptional digital experiences that live on the web.
+            Specializing in creating beautiful, functional, and user-friendly
+            websites and applications.
+          </p>
+
+          <div class="buttons">
+            <a href="cv.pdf" download class="btn btn-fill"
+              ><i class="fa-solid fa-download"></i> Download CV</a
+            >
+            <a href="#projects" class="btn"
+              ><i class="fa-solid fa-briefcase"></i> View My Work</a
+            >
+            <a href="#contact" class="btn"
+              ><i class="fa-solid fa-paper-plane"></i> Contact Me</a
+            >
+          </div>
+
+          <div class="socials">
+            <a href="https://github.com/MuhammadEhtisham816" aria-label="GitHub"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/ehtisham816/"
+              aria-label="LinkedIn"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="mailto:ehtishamsheikh168@gmail.com" aria-label="Email"
+              ><i class="fa-solid fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+
+        <img src="image.jpeg" alt="Photo of Ehtisham" class="profile" />
+      </section>
+      <section id="about">
+        <h2 class="title">My Journey</h2>
+
+        <div class="about-text">
+          <p>
+            👋 Hey there! I'm Ehtisham, a BS Cyber Security student at Iqra
+            University, currently in my 2nd semester. After completing Matric
+            and Intermediate, I chose tech because I want to understand how
+            systems work and how to protect them.
+          </p>
+          <p>
+            💡 I'm building my skills in cyber security and web development. I
+            believe in writing clean code and creating websites that are both
+            secure and easy to use.
+          </p>
+          <p>
+            🚀 My goal is to become a cyber security professional. Outside
+            class, I enjoy exploring new tools and tech trends, and I'm always
+            eager to learn.
+          </p>
+        </div>
+
+        <h3>What I Love</h3>
+        <div class="love-grid">
+          <article class="card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h4>Security</h4>
+            <p>Learning how to keep systems and data safe</p>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-palette"></i>
+            <h4>Design</h4>
+            <p>UI/UX and visual aesthetics</p>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-book-open"></i>
+            <h4>Learning</h4>
+            <p>New tools and technologies</p>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-mug-hot"></i>
+            <h4>Coffee</h4>
+            <p>Fueling creativity one cup at a time</p>
+          </article>
+        </div>
+      </section>
+      <section id="skills">
+        <h2 class="title">My Skills</h2>
+
+        <div class="skill-grid">
+          <article class="skill">
+            <h3><i class="fa-brands fa-html5"></i> HTML/CSS</h3>
+            <p>Semantic and responsive pages</p>
+            <label>75% <progress value="75" max="100"></progress></label>
+          </article>
+          <article class="skill">
+            <h3><i class="fa-brands fa-js"></i> JavaScript</h3>
+            <p>Programming basics for the web</p>
+            <label>45% <progress value="45" max="100"></progress></label>
+          </article>
+          <article class="skill">
+            <h3><i class="fa-brands fa-python"></i> Python</h3>
+            <p>Scripting and automation</p>
+            <label>55% <progress value="55" max="100"></progress></label>
+          </article>
+          <article class="skill">
+            <h3><i class="fa-solid fa-network-wired"></i> Networking</h3>
+            <p>IP addressing, protocols and OSI model</p>
+            <label>55% <progress value="55" max="100"></progress></label>
+          </article>
+          <article class="skill">
+            <h3><i class="fa-brands fa-linux"></i> Linux</h3>
+            <p>Terminal commands and permissions</p>
+            <label>50% <progress value="50" max="100"></progress></label>
+          </article>
+          <article class="skill">
+            <h3><i class="fa-brands fa-git-alt"></i> Git</h3>
+            <p>Version control</p>
+            <label>50% <progress value="50" max="100"></progress></label>
+          </article>
+        </div>
+
+        <h3 class="sub">Tools I'm Exploring</h3>
+        <ul class="badges">
+          <li>React</li>
+          <li>Streamlit</li>
+          <li>VS Code</li>
+          <li>Figma</li>
+          <li>Postman</li>
+        </ul>
+      </section>
+      <section id="projects">
+        <h2 class="title">My Projects</h2>
+
+        <div class="project-grid">
+          <article class="project">
+            <i class="fa-solid fa-id-badge"></i>
+            <h3>Portfolio Website</h3>
+            <p>
+              A responsive personal website with a dark/light toggle and capsule
+              navbar.
+            </p>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+            <a href="#home" class="btn">View</a>
+          </article>
+
+          <article class="project">
+            <i class="fa-solid fa-key"></i>
+            <h3>Password Strength Checker</h3>
+            <p>Checks how strong a password is and gives instant feedback.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Streamlit</li>
+            </ul>
+            <a href="https://github.com/" class="btn">Code</a>
+          </article>
+
+          <article class="project">
+            <i class="fa-solid fa-calculator"></i>
+            <h3>Calculator</h3>
+            <p>A simple calculator for basic arithmetic.</p>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <a href="https://github.com/" class="btn">Code</a>
+          </article>
+        </div>
+      </section>
+      <section id="education">
+        <h2 class="title">Education</h2>
+
+        <div class="timeline">
+          <article class="item">
+            <span class="date">2026 - Present</span>
+            <h3>
+              <i class="fa-solid fa-graduation-cap"></i> BS Cyber Security
+            </h3>
+            <p>Iqra University, Karachi (2nd semester)</p>
+          </article>
+
+          <article class="item">
+            <span class="date">2023 - 2025</span>
+            <h3>
+              <i class="fa-solid fa-school"></i> Intermediate, Computer Science
+            </h3>
+            <p>Government College for Men, Nazimabad, Karachi</p>
+          </article>
+
+          <article class="item">
+            <span class="date">2021 - 2022</span>
+            <h3>
+              <i class="fa-solid fa-book"></i> Matriculation, General Science
+            </h3>
+            <p>Modern Touch English Grammar School, Karachi</p>
+          </article>
+        </div>
+
+        <h3 class="sub">Courses</h3>
+        <div class="timeline">
+          <article class="item">
+            <span class="date">2024 - Present</span>
+            <h3>
+              <i class="fa-solid fa-laptop-code"></i> Web &amp; App Development
+            </h3>
+          </article>
+
+          <article class="item">
+            <span class="date">2023 - Present</span>
+            <h3>
+              <i class="fa-solid fa-robot"></i> AI and Modern Web Technologies
+            </h3>
+          </article>
+        </div>
+      </section>
+      <section id="contact">
+        <h2 class="title">Contact Me</h2>
+
+        <div class="contact-grid">
+          <address class="contact-info">
+            <a href="mailto:ehtishamsheikh168@gmail.com"
+              ><i class="fa-solid fa-envelope"></i>
+              ehtishamsheikh168@gmail.com</a
+            >
+            <a href="tel:+923187855360"
+              ><i class="fa-solid fa-phone"></i> +92 318 7855360</a
+            >
+            <a href="https://www.linkedin.com/in/ehtisham816/" target="_blank"
+              ><i class="fa-brands fa-linkedin"></i>
+              linkedin.com/in/ehtisham816</a
+            >
+            <a href="https://github.com/MuhammadEhtisham816" target="_blank"
+              ><i class="fa-brands fa-github"></i>
+              github.com/MuhammadEhtisham816</a
+            >
+            <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+          </address>
+
+          <form
+            class="contact-form"
+            action="mailto:ehtishamsheikh168@gmail.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <input
+              type="text"
+              name="Name"
+              placeholder="Name"
+              aria-label="Name"
+              required
+            />
+            <input
+              type="email"
+              name="Email"
+              placeholder="Email"
+              aria-label="Email"
+              required
+            />
+            <input
+              type="text"
+              name="Subject"
+              placeholder="Subject"
+              aria-label="Subject"
+              required
+            />
+            <textarea
+              name="Message"
+              rows="5"
+              placeholder="Message"
+              aria-label="Message"
+              required
+            ></textarea>
+            <button type="submit" class="btn btn-fill">Send Message</button>
+          </form>
+        </div>
+      </section>
+      <footer class="footer">
+        <div class="footer-top">
+          <div>
+            <h3>Ehtisham</h3>
+            <p>
+              Cyber Security Enthusiast from Karachi, studying at Iqra
+              University.
+            </p>
+          </div>
+
+          <nav aria-label="Footer">
+            <h4>Quick Links</h4>
+            <ul class="footer-list">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#education">Education</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div>
+            <h4>Get in Touch</h4>
+            <ul class="footer-list">
+              <li>
+                <a href="mailto:ehtishamsheikh168@gmail.com"
+                  ><i class="fa-solid fa-envelope"></i>
+                  ehtishamsheikh168@gmail.com</a
+                >
+              </li>
+              <li>
+                <a href="tel:+923187855360"
+                  ><i class="fa-solid fa-phone"></i> +92 318 7855360</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/ehtisham816/"
+                  target="_blank"
+                  ><i class="fa-brands fa-linkedin"></i> LinkedIn</a
+                >
+              </li>
+              <li>
+                <a href="https://github.com/MuhammadEhtisham816" target="_blank"
+                  ><i class="fa-brands fa-github"></i> GitHub</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Ehtisham. All rights reserved.</p>
+          <p>
+            Made with <i class="fa-solid fa-heart"></i> using HTML &amp; CSS
+          </p>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
